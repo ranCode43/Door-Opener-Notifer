@@ -1,0 +1,7 @@
+Item,Quantity,Purpose,Estimated Cost,Source,Purchased By,Notes
+ESP32 Development Board,1,Main microcontroller with Wi-Fi,8.99,Personal purchase,Ranen Gizaw,Used as the brain of the project
+MPU6050 Motion Sensor,1,Detects motion and acceleration,3.99,Personal purchase,Ranen Gizaw,Used to detect door movement
+Jumper Wires,4-8,Electrical connections,3.99,Personal purchase,Ranen Gizaw,Used to connect ESP32 and MPU6050
+USB Cable,1,Powers and programs the ESP32,2.99,Personal purchase,Ranen Gizaw,Used for uploading code and powering the board
+Tape / Mounting Material,1,Mounting the board and sensor to the door,1.00,Personal purchase,Ranen Gizaw,Used to hold the parts in place
+USB Power Bank (optional),1,Portable power source,10.00,Optional personal purchase,Ranen Gizaw,Optional for standalone use
